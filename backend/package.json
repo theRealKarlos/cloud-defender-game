@@ -51,5 +51,14 @@
       "*.js",
       "!*.test.js"
     ]
+  },
+  "overrides": {
+    "glob": "^15.0.9",
+    "test-exclude": {
+      "minimatch": "^11.0.21"
+    },
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.21"
+    }
   }
 }

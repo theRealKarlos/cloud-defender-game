@@ -119,11 +119,12 @@ jobs:
         with:
           languages: javascript
           queries: security-and-quality
+          config-file: ./.github/codeql/codeql-config.yml
 
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v3
         with:
-          category: "/language:javascript"
+          category: "/language:javascript/${{ inputs.component }}"
 
       - name: Upload essential CI artefacts
         id: ci-artefacts

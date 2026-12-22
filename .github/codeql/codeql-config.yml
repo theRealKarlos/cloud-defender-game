@@ -1,0 +1,7 @@
+name: Cloud Defenders CodeQL config
+
+# Generated test coverage reports are produced by the CI job before CodeQL runs.
+# They are third-party report code, not application source, so exclude them.
+paths-ignore:
+  - "**/coverage/**"
+  - "**/node_modules/**"
